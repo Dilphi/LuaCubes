@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="12dp">
+
+        <TextView android:id="@+id/title" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textSize="22sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/task" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="4dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Lua: function voxel(x, y, z) → true/false, координаты 0..4"
+            android:textSize="12sp" android:textColor="#888888" android:layout_marginTop="4dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="8dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Цель"/>
+                <com.example.luacubes.IsoView android:id="@+id/targetView"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="8dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Твоя фигура"/>
+                <com.example.luacubes.IsoView android:id="@+id/myView"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <EditText android:id="@+id/codeEdit"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minLines="8" android:gravity="top|start" android:padding="8dp"
+            android:layout_marginTop="8dp" android:background="#1E1E1E"
+            android:textColor="#E0E0E0" android:typeface="monospace" android:textSize="14sp"
+            android:inputType="textMultiLine|textNoSuggestions"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="8dp">
+            <Button android:id="@+id/runBtn" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Запустить"/>
+            <Button android:id="@+id/nextBtn" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Следующий уровень"
+                android:visibility="gone" android:layout_marginStart="8dp"/>
+        </LinearLayout>
+
+        <TextView android:id="@+id/status" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="8dp"/>
+    </LinearLayout>
+</ScrollView>
