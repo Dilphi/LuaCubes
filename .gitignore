@@ -1,0 +1,31 @@
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.gradle/
+local.properties
+.DS_Store
+
+# Build (любая папка build на любом уровне)
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# APK / AAB / бинарники
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Keystore
+*.jks
+*.keystore
+keystore.properties
+
+# Логи
+*.log
+
+# Kotlin
+.kotlin/
