@@ -51,8 +51,11 @@ app/src/main/java/com/example/luacubes/
 └── IsoView.kt        — кастомный View для изометрической отрисовки
 
 app/src/main/res/
+
 ├── layout/activity_main.xml  — разметка экрана
+
 ├── values/themes.xml         — светлая тема
+
 └── values-night/themes.xml   — тёмная тема
 
 Как работает проверка
