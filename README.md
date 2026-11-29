@@ -43,8 +43,11 @@ end
 
 app/src/main/java/com/example/luacubes/
 ├── MainActivity.kt   — главный экран, логика смены уровней и проверки решений
+
 ├── Levels.kt         — описание уровней и правил построения фигур
+
 ├── LuaRunner.kt      — мост между Kotlin и Lua (запуск кода игрока)
+
 └── IsoView.kt        — кастомный View для изометрической отрисовки
 
 app/src/main/res/
